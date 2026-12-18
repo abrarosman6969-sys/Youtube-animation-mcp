@@ -1,0 +1,7 @@
+
+{
+  "name": "youtube-animation-mcp",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18",
+  "compatibility_flags": ["nodejs_compat"]
+}
